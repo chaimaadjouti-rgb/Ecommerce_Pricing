@@ -1,0 +1,31 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django
+backend/db.sqlite3
+
+# Vue / Node
+frontend/node_modules/
+frontend/dist/
+
+# Environnement et secrets
+.env
+.env.*
+
+# Éditeurs
+.vscode/
+# Gros datasets Amazon
+datasets/processed/amazon_cleaned.csv
+datasets/processed/amazon_transformer_clean.csv
+datasets/reviews/amazon_reviews.tsv
+# Gros datasets Amazon
+datasets/processed/amazon_cleaned.csv
+datasets/processed/amazon_transformer_clean.csv
+datasets/reviews/amazon_reviews.tsv
+
+# Poids volumineux des modèles DistilBERT
+models/distilbert_amazon_improved/model.safetensors
+models/distilbert_flipkart_improved/model.safetensors

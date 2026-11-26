@@ -1,0 +1,1201 @@
+Review,Sentiment,label,Predicted_Label,Predicted_Sentiment
+worthless,negative,0,0,Negative
+classy product,positive,2,2,Positive
+moderate,neutral,1,1,Neutral
+awesome,positive,2,2,Positive
+pretty good,positive,2,2,Positive
+super!,positive,2,2,Positive
+could be way better,neutral,1,0,Negative
+unsatisfactory,negative,0,0,Negative
+pretty good,positive,2,2,Positive
+absolute rubbish!,neutral,1,0,Negative
+does the job,neutral,1,1,Neutral
+not specified,neutral,1,1,Neutral
+could be way better,negative,0,0,Negative
+highly recommended,positive,2,2,Positive
+brilliant,positive,2,2,Positive
+delightful,positive,2,2,Positive
+very good,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+fair,neutral,1,1,Neutral
+terrific,positive,2,2,Positive
+horrible,negative,0,0,Negative
+does the job,negative,0,1,Neutral
+value-for-money,neutral,1,2,Positive
+five stars,negative,0,1,Neutral
+utterly disappointed,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+could be way better,neutral,1,0,Negative
+fair,neutral,1,1,Neutral
+just wow!,positive,2,2,Positive
+delightful,positive,2,2,Positive
+decent product,negative,0,1,Neutral
+does the job,neutral,1,1,Neutral
+worth the money,neutral,1,1,Neutral
+expected a better product,negative,0,0,Negative
+brilliant,positive,2,2,Positive
+highly recommended,positive,2,2,Positive
+terrific purchase,positive,2,2,Positive
+worst experience ever!,neutral,1,0,Negative
+perfect product!,positive,2,2,Positive
+nice,positive,2,1,Neutral
+not specified,negative,0,1,Neutral
+moderate,negative,0,1,Neutral
+good,neutral,1,1,Neutral
+best in the market!,positive,2,2,Positive
+not specified,positive,2,1,Neutral
+waste of money!,negative,0,0,Negative
+decent product,neutral,1,1,Neutral
+not recommended at all,negative,0,0,Negative
+wonderful,positive,2,2,Positive
+simply awesome,positive,2,2,Positive
+useless product,negative,0,0,Negative
+not specified,negative,0,1,Neutral
+very poor,neutral,1,0,Negative
+value-for-money,positive,2,2,Positive
+fair,negative,0,1,Neutral
+just wow!,positive,2,2,Positive
+unsatisfactory,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+unsatisfactory,negative,0,0,Negative
+worth every penny,neutral,1,2,Positive
+delightful,neutral,1,2,Positive
+terrific purchase,positive,2,2,Positive
+worth every penny,neutral,1,2,Positive
+not recommended at all,negative,0,0,Negative
+very good,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+pretty good,negative,0,2,Positive
+brilliant,positive,2,2,Positive
+very poor,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+worth the money,positive,2,1,Neutral
+not specified,neutral,1,1,Neutral
+fair,positive,2,1,Neutral
+very poor,negative,0,0,Negative
+did not meet expectations,negative,0,0,Negative
+best in the market!,neutral,1,2,Positive
+useless product,negative,0,0,Negative
+expected a better product,negative,0,0,Negative
+waste of money!,neutral,1,0,Negative
+utterly disappointed,negative,0,0,Negative
+don't waste your money,negative,0,0,Negative
+very good,positive,2,2,Positive
+delightful,neutral,1,2,Positive
+worst experience ever!,negative,0,0,Negative
+excellent,neutral,1,2,Positive
+fabulous!,positive,2,2,Positive
+worth every penny,positive,2,2,Positive
+fair,positive,2,1,Neutral
+awesome,positive,2,2,Positive
+good,neutral,1,1,Neutral
+waste of money!,negative,0,0,Negative
+fair,neutral,1,1,Neutral
+super!,positive,2,2,Positive
+really nice,positive,2,2,Positive
+slightly disappointed,negative,0,1,Neutral
+terrific purchase,positive,2,2,Positive
+just okay,negative,0,1,Neutral
+awesome,positive,2,2,Positive
+just okay,neutral,1,1,Neutral
+fabulous!,positive,2,2,Positive
+useless product,negative,0,0,Negative
+horrible,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+does the job,positive,2,1,Neutral
+mind-blowing purchase,neutral,1,2,Positive
+terrific,positive,2,2,Positive
+brilliant,neutral,1,2,Positive
+really nice,positive,2,2,Positive
+not good,negative,0,0,Negative
+great product,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+bad quality,negative,0,1,Neutral
+absolute rubbish!,negative,0,0,Negative
+excellent,positive,2,2,Positive
+just okay,negative,0,1,Neutral
+nice,neutral,1,1,Neutral
+not specified,positive,2,1,Neutral
+hated it!,negative,0,0,Negative
+does the job,neutral,1,1,Neutral
+utterly disappointed,negative,0,0,Negative
+slightly disappointed,negative,0,1,Neutral
+bad quality,negative,0,1,Neutral
+nice,neutral,1,1,Neutral
+not specified,negative,0,1,Neutral
+could be way better,negative,0,0,Negative
+good choice,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+not specified,positive,2,1,Neutral
+classy product,positive,2,2,Positive
+good,neutral,1,1,Neutral
+awesome,positive,2,2,Positive
+just okay,negative,0,1,Neutral
+good,neutral,1,1,Neutral
+horrible,negative,0,0,Negative
+don't waste your money,neutral,1,0,Negative
+utterly disappointed,negative,0,0,Negative
+wonderful,neutral,1,2,Positive
+not specified,negative,0,1,Neutral
+simply awesome,positive,2,2,Positive
+hated it!,negative,0,0,Negative
+worth every penny,positive,2,2,Positive
+terrific purchase,positive,2,2,Positive
+waste of money!,negative,0,0,Negative
+mind-blowing purchase,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+i should have bought it earlier....,positive,2,1,Neutral
+terrible product,negative,0,0,Negative
+terrible product,negative,0,0,Negative
+bad quality,negative,0,1,Neutral
+useless product,negative,0,0,Negative
+absolute rubbish!,negative,0,0,Negative
+terrific purchase,positive,2,2,Positive
+awesome,positive,2,2,Positive
+does the job,neutral,1,1,Neutral
+horrible,negative,0,0,Negative
+bad quality,negative,0,1,Neutral
+just okay,neutral,1,1,Neutral
+decent product,neutral,1,1,Neutral
+mind-blowing purchase,neutral,1,2,Positive
+moderate,negative,0,1,Neutral
+terrific,positive,2,2,Positive
+not recommended at all,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+pretty good,negative,0,2,Positive
+not good,neutral,1,0,Negative
+don't waste your money,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+just okay,neutral,1,1,Neutral
+worst product ever,negative,0,0,Negative
+awesome,positive,2,2,Positive
+absolute rubbish!,negative,0,0,Negative
+simply awesome,neutral,1,2,Positive
+really nice,neutral,1,2,Positive
+did not meet expectations,neutral,1,0,Negative
+wonderful,positive,2,2,Positive
+fabulous!,positive,2,2,Positive
+very poor,negative,0,0,Negative
+very good,neutral,1,2,Positive
+must buy!,positive,2,2,Positive
+perfect product!,positive,2,2,Positive
+good,negative,0,1,Neutral
+delightful,positive,2,2,Positive
+perfect product!,positive,2,2,Positive
+worthless,neutral,1,0,Negative
+useless product,neutral,1,0,Negative
+not specified,positive,2,1,Neutral
+classy product,negative,0,2,Positive
+utterly disappointed,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+really nice,neutral,1,2,Positive
+decent product,negative,0,1,Neutral
+delightful,positive,2,2,Positive
+utterly disappointed,negative,0,0,Negative
+fair,neutral,1,1,Neutral
+veryy poor.....,negative,0,0,Negative
+nice,negative,0,1,Neutral
+super!,neutral,1,2,Positive
+not good,negative,0,0,Negative
+not specified,negative,0,1,Neutral
+good choice,neutral,1,2,Positive
+terrific purchase,neutral,1,2,Positive
+awesome,positive,2,2,Positive
+waste of money!,negative,0,0,Negative
+just okay,negative,0,1,Neutral
+absolute rubbish!,negative,0,0,Negative
+worth the money,negative,0,1,Neutral
+simply awesome,neutral,1,2,Positive
+bad quality,neutral,1,1,Neutral
+absolute rubbish!,negative,0,0,Negative
+did not meet expectations,negative,0,0,Negative
+pretty good,neutral,1,2,Positive
+nice,positive,2,1,Neutral
+slightly disappointed,negative,0,1,Neutral
+worst experience ever!,negative,0,0,Negative
+worth the money,positive,2,1,Neutral
+waste of money!,negative,0,0,Negative
+absolute rubbish!,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+not specified,neutral,1,1,Neutral
+terrible product,negative,0,0,Negative
+mind-blowing purchase,positive,2,2,Positive
+absolute rubbish!,negative,0,0,Negative
+good quality product,positive,2,1,Neutral
+good quality product,positive,2,1,Neutral
+decent product,negative,0,1,Neutral
+did not meet expectations,negative,0,0,Negative
+classy product,neutral,1,2,Positive
+does the job,neutral,1,1,Neutral
+delightful,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+did not meet expectations,negative,0,0,Negative
+not good,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+great product,neutral,1,2,Positive
+mind-blowing purchase,positive,2,2,Positive
+just wow!,neutral,1,2,Positive
+decent product,neutral,1,1,Neutral
+worst experience ever!,neutral,1,0,Negative
+decent product,neutral,1,1,Neutral
+unsatisfactory,neutral,1,0,Negative
+classy product,neutral,1,2,Positive
+does the job,neutral,1,1,Neutral
+very good,positive,2,2,Positive
+did not meet expectations,neutral,1,0,Negative
+highly recommended,positive,2,2,Positive
+not recommended at all,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+hated it!,negative,0,0,Negative
+brilliant,positive,2,2,Positive
+decent product,negative,0,1,Neutral
+fair,neutral,1,1,Neutral
+decent product,neutral,1,1,Neutral
+just wow!,neutral,1,2,Positive
+worst experience ever!,negative,0,0,Negative
+don't waste your money,negative,0,0,Negative
+decent product,neutral,1,1,Neutral
+fair,negative,0,1,Neutral
+slightly disappointed,negative,0,1,Neutral
+awesome,neutral,1,2,Positive
+absolute rubbish!,negative,0,0,Negative
+useless product,negative,0,0,Negative
+just okay,neutral,1,1,Neutral
+good choice,positive,2,2,Positive
+perfect product!,positive,2,2,Positive
+brilliant,negative,0,2,Positive
+worst experience ever!,negative,0,0,Negative
+unsatisfactory,negative,0,0,Negative
+decent product,negative,0,1,Neutral
+delightful,positive,2,2,Positive
+nice product,neutral,1,2,Positive
+highly recommended,positive,2,2,Positive
+very good,positive,2,2,Positive
+not specified,neutral,1,1,Neutral
+utterly disappointed,neutral,1,0,Negative
+great product,positive,2,2,Positive
+fair,neutral,1,1,Neutral
+classy product,neutral,1,2,Positive
+fair,negative,0,1,Neutral
+terrible product,neutral,1,0,Negative
+fabulous!,positive,2,2,Positive
+worst experience ever!,negative,0,0,Negative
+super!,positive,2,2,Positive
+terrific,positive,2,2,Positive
+utterly disappointed,negative,0,0,Negative
+not good,negative,0,0,Negative
+good quality product,neutral,1,1,Neutral
+best in the market!,positive,2,2,Positive
+classy product,positive,2,2,Positive
+best in the market!,positive,2,2,Positive
+fabulous!,positive,2,2,Positive
+fair,neutral,1,1,Neutral
+mind-blowing purchase,positive,2,2,Positive
+worthless,negative,0,0,Negative
+decent product,positive,2,1,Neutral
+not recommended at all,negative,0,0,Negative
+classy product,positive,2,2,Positive
+decent product,neutral,1,1,Neutral
+great product,positive,2,2,Positive
+decent product,neutral,1,1,Neutral
+waste of money!,negative,0,0,Negative
+good,negative,0,1,Neutral
+slightly disappointed,negative,0,1,Neutral
+good choice,neutral,1,2,Positive
+waste of money!,negative,0,0,Negative
+not good,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+expected a better product,negative,0,0,Negative
+good,positive,2,1,Neutral
+must buy!,positive,2,2,Positive
+pretty good,neutral,1,2,Positive
+not specified,positive,2,1,Neutral
+decent product,neutral,1,1,Neutral
+expected a better product,negative,0,0,Negative
+excellent,positive,2,2,Positive
+super!,positive,2,2,Positive
+worst experience ever!,negative,0,0,Negative
+super!,positive,2,2,Positive
+delightful,positive,2,2,Positive
+good,negative,0,1,Neutral
+fair,neutral,1,1,Neutral
+just okay,neutral,1,1,Neutral
+must buy!,positive,2,2,Positive
+must buy!,neutral,1,2,Positive
+expected a better product,neutral,1,0,Negative
+bad quality,negative,0,1,Neutral
+classy product,neutral,1,2,Positive
+horrible,negative,0,0,Negative
+good,positive,2,1,Neutral
+nice,neutral,1,1,Neutral
+good,negative,0,1,Neutral
+good,positive,2,1,Neutral
+not good,neutral,1,0,Negative
+does the job,positive,2,1,Neutral
+pretty good,neutral,1,2,Positive
+horrible,negative,0,0,Negative
+great product,positive,2,2,Positive
+does the job,neutral,1,1,Neutral
+perfect product!,positive,2,2,Positive
+excellent,positive,2,2,Positive
+just okay,neutral,1,1,Neutral
+wonderful,positive,2,2,Positive
+just okay,neutral,1,1,Neutral
+unsatisfactory,negative,0,0,Negative
+could be way better,neutral,1,0,Negative
+nice product,positive,2,2,Positive
+awesome,neutral,1,2,Positive
+must buy!,positive,2,2,Positive
+terrific purchase,positive,2,2,Positive
+don't waste your money,negative,0,0,Negative
+nice,negative,0,1,Neutral
+perfect product!,neutral,1,2,Positive
+nice,neutral,1,1,Neutral
+value-for-money,neutral,1,2,Positive
+useless product,negative,0,0,Negative
+highly recommended,positive,2,2,Positive
+excellent,positive,2,2,Positive
+highly recommended,positive,2,2,Positive
+fair,positive,2,1,Neutral
+moderate,negative,0,1,Neutral
+brilliant,positive,2,2,Positive
+decent product,positive,2,1,Neutral
+terrible product,neutral,1,0,Negative
+good choice,negative,0,2,Positive
+just okay,neutral,1,1,Neutral
+not specified,neutral,1,1,Neutral
+absolute rubbish!,neutral,1,0,Negative
+wonderful,positive,2,2,Positive
+expected a better product,negative,0,0,Negative
+worth every penny,neutral,1,2,Positive
+worst experience ever!,negative,0,0,Negative
+worth every penny,positive,2,2,Positive
+good quality product,positive,2,1,Neutral
+did not meet expectations,neutral,1,0,Negative
+worth the money,positive,2,1,Neutral
+mind-blowing purchase,positive,2,2,Positive
+worthless,neutral,1,0,Negative
+excellent,positive,2,2,Positive
+excellent,positive,2,2,Positive
+good,neutral,1,1,Neutral
+just wow!,positive,2,2,Positive
+just okay,neutral,1,1,Neutral
+good,neutral,1,1,Neutral
+worth every penny,neutral,1,2,Positive
+delightful,negative,0,2,Positive
+awesome,neutral,1,2,Positive
+not specified,positive,2,1,Neutral
+moderate,negative,0,1,Neutral
+not specified,positive,2,1,Neutral
+value-for-money,positive,2,2,Positive
+decent product,negative,0,1,Neutral
+awesome,neutral,1,2,Positive
+must buy!,positive,2,2,Positive
+hated it!,negative,0,0,Negative
+unsatisfactory,positive,2,0,Negative
+waste of money!,negative,0,0,Negative
+great product,positive,2,2,Positive
+must buy!,neutral,1,2,Positive
+expected a better product,negative,0,0,Negative
+simply awesome,positive,2,2,Positive
+nice,negative,0,1,Neutral
+nice,neutral,1,1,Neutral
+not recommended at all,negative,0,0,Negative
+brilliant,positive,2,2,Positive
+nice product,neutral,1,2,Positive
+very good,negative,0,2,Positive
+terrific,neutral,1,2,Positive
+awesome,positive,2,2,Positive
+worst experience ever!,negative,0,0,Negative
+very good,negative,0,2,Positive
+worthless,negative,0,0,Negative
+wonderful,positive,2,2,Positive
+terrific,neutral,1,2,Positive
+just okay,neutral,1,1,Neutral
+brilliant,positive,2,2,Positive
+wonderful,neutral,1,2,Positive
+could be way better,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+brilliant,positive,2,2,Positive
+moderate,negative,0,1,Neutral
+not specified,neutral,1,1,Neutral
+really nice,positive,2,2,Positive
+wonderful,neutral,1,2,Positive
+very poor,negative,0,0,Negative
+terrific,neutral,1,2,Positive
+nice,neutral,1,1,Neutral
+fabulous!,neutral,1,2,Positive
+decent product,neutral,1,1,Neutral
+decent product,neutral,1,1,Neutral
+good quality product,positive,2,1,Neutral
+worth the money,negative,0,1,Neutral
+good,neutral,1,1,Neutral
+pretty good,neutral,1,2,Positive
+not specified,negative,0,1,Neutral
+not specified,positive,2,1,Neutral
+not recommended at all,negative,0,0,Negative
+useless product,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+does the job,neutral,1,1,Neutral
+just wow!,neutral,1,2,Positive
+worst experience ever!,negative,0,0,Negative
+good,positive,2,1,Neutral
+unsatisfactory,negative,0,0,Negative
+fair,neutral,1,1,Neutral
+hated it!,negative,0,0,Negative
+does the job,neutral,1,1,Neutral
+mind-blowing purchase,neutral,1,2,Positive
+unsatisfactory,negative,0,0,Negative
+really nice,neutral,1,2,Positive
+worst experience ever!,neutral,1,0,Negative
+not specified,neutral,1,1,Neutral
+did not meet expectations,negative,0,0,Negative
+useless product,negative,0,0,Negative
+not specified,negative,0,1,Neutral
+not recommended at all,negative,0,0,Negative
+worth the money,neutral,1,1,Neutral
+mind-blowing purchase,neutral,1,2,Positive
+terrible product,neutral,1,0,Negative
+absolute rubbish!,negative,0,0,Negative
+terrific purchase,neutral,1,2,Positive
+fabulous!,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+very poor,negative,0,0,Negative
+wonderful,positive,2,2,Positive
+slightly disappointed,negative,0,1,Neutral
+nice,negative,0,1,Neutral
+absolute rubbish!,negative,0,0,Negative
+mind-blowing purchase,positive,2,2,Positive
+must buy!,positive,2,2,Positive
+worthless,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+worth every penny,positive,2,2,Positive
+mind-blowing purchase,positive,2,2,Positive
+utterly disappointed,negative,0,0,Negative
+highly recommended,positive,2,2,Positive
+expected a better product,negative,0,0,Negative
+nice product,positive,2,2,Positive
+absolute rubbish!,negative,0,0,Negative
+very poor,negative,0,0,Negative
+wonderful,positive,2,2,Positive
+good,neutral,1,1,Neutral
+terrific purchase,positive,2,2,Positive
+nice,positive,2,1,Neutral
+highly recommended,positive,2,2,Positive
+highly recommended,positive,2,2,Positive
+don't waste your money,negative,0,0,Negative
+just okay,neutral,1,1,Neutral
+don't waste your money,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+value-for-money,positive,2,2,Positive
+waste of money!,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+moderate,negative,0,1,Neutral
+brilliant,positive,2,2,Positive
+unsatisfactory,negative,0,0,Negative
+good,neutral,1,1,Neutral
+not specified,neutral,1,1,Neutral
+nice product,positive,2,2,Positive
+nice product,neutral,1,2,Positive
+highly recommended,neutral,1,2,Positive
+slightly disappointed,neutral,1,1,Neutral
+not specified,neutral,1,1,Neutral
+pretty good,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+wonderful,negative,0,2,Positive
+fair,neutral,1,1,Neutral
+value-for-money,neutral,1,2,Positive
+simply awesome,positive,2,2,Positive
+decent product,neutral,1,1,Neutral
+worth every penny,positive,2,2,Positive
+brilliant,neutral,1,2,Positive
+just wow!,positive,2,2,Positive
+terrific purchase,neutral,1,2,Positive
+brilliant,neutral,1,2,Positive
+brilliant,positive,2,2,Positive
+really nice,positive,2,2,Positive
+perfect product!,positive,2,2,Positive
+value-for-money,negative,0,2,Positive
+value-for-money,positive,2,2,Positive
+super!,neutral,1,2,Positive
+terrific,positive,2,2,Positive
+brilliant,neutral,1,2,Positive
+very good,neutral,1,2,Positive
+simply awesome,neutral,1,2,Positive
+nice,neutral,1,1,Neutral
+worth every penny,neutral,1,2,Positive
+good quality product,positive,2,1,Neutral
+decent product,negative,0,1,Neutral
+absolute rubbish!,neutral,1,0,Negative
+not specified,negative,0,1,Neutral
+nice,negative,0,1,Neutral
+brilliant,positive,2,2,Positive
+worth every penny,positive,2,2,Positive
+utterly disappointed,negative,0,0,Negative
+useless product,negative,0,0,Negative
+brilliant,positive,2,2,Positive
+very poor,negative,0,0,Negative
+worth every penny,neutral,1,2,Positive
+good choice,neutral,1,2,Positive
+must buy!,positive,2,2,Positive
+worst experience ever!,neutral,1,0,Negative
+value-for-money,neutral,1,2,Positive
+mind-blowing purchase,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+moderate,negative,0,1,Neutral
+excellent,positive,2,2,Positive
+good quality product,neutral,1,1,Neutral
+classy product,positive,2,2,Positive
+need to check,negative,0,1,Neutral
+not specified,negative,0,1,Neutral
+brilliant,positive,2,2,Positive
+good,neutral,1,1,Neutral
+fair,negative,0,1,Neutral
+absolute rubbish!,negative,0,0,Negative
+decent product,neutral,1,1,Neutral
+terrible product,negative,0,0,Negative
+utterly disappointed,neutral,1,0,Negative
+excellent,neutral,1,2,Positive
+utterly disappointed,negative,0,0,Negative
+horrible,negative,0,0,Negative
+pretty good,neutral,1,2,Positive
+wonderful,negative,0,2,Positive
+utterly disappointed,negative,0,0,Negative
+does the job,neutral,1,1,Neutral
+utterly disappointed,negative,0,0,Negative
+just wow!,positive,2,2,Positive
+must buy!,neutral,1,2,Positive
+awesome,positive,2,2,Positive
+utterly disappointed,negative,0,0,Negative
+just wow!,positive,2,2,Positive
+worth every penny,neutral,1,2,Positive
+worst experience ever!,negative,0,0,Negative
+terrific purchase,negative,0,2,Positive
+utterly disappointed,neutral,1,0,Negative
+great product,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+classy product,positive,2,2,Positive
+bad quality,negative,0,1,Neutral
+terrible product,negative,0,0,Negative
+terrible product,negative,0,0,Negative
+moderate,negative,0,1,Neutral
+perfect product!,neutral,1,2,Positive
+worthless,negative,0,0,Negative
+hated it!,neutral,1,0,Negative
+good choice,positive,2,2,Positive
+worth every penny,neutral,1,2,Positive
+good choice,neutral,1,2,Positive
+super!,positive,2,2,Positive
+pretty good,neutral,1,2,Positive
+could be way better,negative,0,0,Negative
+useless product,negative,0,0,Negative
+super!,positive,2,2,Positive
+terrific purchase,positive,2,2,Positive
+just okay,neutral,1,1,Neutral
+just okay,neutral,1,1,Neutral
+waste of money!,negative,0,0,Negative
+wonderful,neutral,1,2,Positive
+mind-blowing purchase,neutral,1,2,Positive
+worst experience ever!,negative,0,0,Negative
+don't waste your money,neutral,1,0,Negative
+absolute rubbish!,negative,0,0,Negative
+good,neutral,1,1,Neutral
+mind-blowing purchase,positive,2,2,Positive
+bad quality,neutral,1,1,Neutral
+fair,positive,2,1,Neutral
+super!,positive,2,2,Positive
+terrific,neutral,1,2,Positive
+hated it!,negative,0,0,Negative
+worth every penny,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+highly recommended,negative,0,2,Positive
+slightly disappointed,neutral,1,1,Neutral
+moderate,neutral,1,1,Neutral
+highly recommended,positive,2,2,Positive
+really nice,positive,2,2,Positive
+worth the money,positive,2,1,Neutral
+slightly disappointed,negative,0,1,Neutral
+moderate,neutral,1,1,Neutral
+not good,negative,0,0,Negative
+useless product,negative,0,0,Negative
+not specified,neutral,1,1,Neutral
+moderate,negative,0,1,Neutral
+perfect product!,positive,2,2,Positive
+delightful,positive,2,2,Positive
+super!,positive,2,2,Positive
+just okay,neutral,1,1,Neutral
+bad quality,neutral,1,1,Neutral
+slightly disappointed,positive,2,1,Neutral
+really nice,positive,2,2,Positive
+could be way better,negative,0,0,Negative
+wonderful,positive,2,2,Positive
+not specified,negative,0,1,Neutral
+worth every penny,positive,2,2,Positive
+unsatisfactory,negative,0,0,Negative
+terrific purchase,positive,2,2,Positive
+useless product,negative,0,0,Negative
+nice product,positive,2,2,Positive
+terrible product,negative,0,0,Negative
+good quality product,positive,2,1,Neutral
+fabulous!,neutral,1,2,Positive
+highly recommended,positive,2,2,Positive
+useless product,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+perfect product!,positive,2,2,Positive
+really nice,positive,2,2,Positive
+moderate,negative,0,1,Neutral
+great product,positive,2,2,Positive
+expected a better product,negative,0,0,Negative
+horrible,negative,0,0,Negative
+excellent,positive,2,2,Positive
+not specified,neutral,1,1,Neutral
+decent product,neutral,1,1,Neutral
+just okay,neutral,1,1,Neutral
+slightly disappointed,negative,0,1,Neutral
+pretty good,positive,2,2,Positive
+absolute rubbish!,negative,0,0,Negative
+excellent,positive,2,2,Positive
+not specified,negative,0,1,Neutral
+terrific purchase,positive,2,2,Positive
+best in the market!,positive,2,2,Positive
+terrible product,negative,0,0,Negative
+fair,positive,2,1,Neutral
+fair,neutral,1,1,Neutral
+decent product,neutral,1,1,Neutral
+not specified,neutral,1,1,Neutral
+just okay,negative,0,1,Neutral
+fair,neutral,1,1,Neutral
+not specified,negative,0,1,Neutral
+absolute rubbish!,negative,0,0,Negative
+decent product,neutral,1,1,Neutral
+delightful,positive,2,2,Positive
+value-for-money,neutral,1,2,Positive
+absolute rubbish!,negative,0,0,Negative
+terrific,neutral,1,2,Positive
+perfect product!,neutral,1,2,Positive
+awesome,positive,2,2,Positive
+excellent,positive,2,2,Positive
+good quality product,neutral,1,1,Neutral
+awesome,positive,2,2,Positive
+fair,neutral,1,1,Neutral
+nice,negative,0,1,Neutral
+great product,positive,2,2,Positive
+fabulous!,positive,2,2,Positive
+just okay,negative,0,1,Neutral
+not good,negative,0,0,Negative
+really nice,positive,2,2,Positive
+utterly disappointed,neutral,1,0,Negative
+just okay,neutral,1,1,Neutral
+utterly disappointed,negative,0,0,Negative
+does the job,neutral,1,1,Neutral
+expected a better product,negative,0,0,Negative
+value-for-money,positive,2,2,Positive
+very poor,negative,0,0,Negative
+pretty good,neutral,1,2,Positive
+value-for-money,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+bad quality,neutral,1,1,Neutral
+did not meet expectations,negative,0,0,Negative
+utterly disappointed,negative,0,0,Negative
+waste of money!,neutral,1,0,Negative
+good quality product,neutral,1,1,Neutral
+excellent,positive,2,2,Positive
+wonderful,negative,0,2,Positive
+expected a better product,negative,0,0,Negative
+super!,positive,2,2,Positive
+pretty good,neutral,1,2,Positive
+not specified,negative,0,1,Neutral
+must buy!,positive,2,2,Positive
+could be way better,neutral,1,0,Negative
+great product,positive,2,2,Positive
+value-for-money,neutral,1,2,Positive
+fabulous!,positive,2,2,Positive
+decent product,neutral,1,1,Neutral
+wonderful,neutral,1,2,Positive
+good choice,positive,2,2,Positive
+excellent,negative,0,2,Positive
+not specified,neutral,1,1,Neutral
+delightful,neutral,1,2,Positive
+not specified,neutral,1,1,Neutral
+really nice,neutral,1,2,Positive
+new one,neutral,1,2,Positive
+mind-blowing purchase,positive,2,2,Positive
+could be way better,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+worth every penny,neutral,1,2,Positive
+pretty good,positive,2,2,Positive
+must buy!,positive,2,2,Positive
+worthless,negative,0,0,Negative
+terrible product,negative,0,0,Negative
+pretty good,neutral,1,2,Positive
+just okay,neutral,1,1,Neutral
+worthless,negative,0,0,Negative
+worth every penny,neutral,1,2,Positive
+not specified,neutral,1,1,Neutral
+utterly disappointed,neutral,1,0,Negative
+fabulous!,positive,2,2,Positive
+fabulous!,neutral,1,2,Positive
+must buy!,positive,2,2,Positive
+terrible product,negative,0,0,Negative
+could be way better,neutral,1,0,Negative
+terrible product,negative,0,0,Negative
+worthless,negative,0,0,Negative
+just wow!,positive,2,2,Positive
+waste of money!,neutral,1,0,Negative
+mind-blowing purchase,positive,2,2,Positive
+wonderful,neutral,1,2,Positive
+must buy!,negative,0,2,Positive
+good,neutral,1,1,Neutral
+not specified,positive,2,1,Neutral
+not recommended at all,negative,0,0,Negative
+absolute rubbish!,negative,0,0,Negative
+useless product,negative,0,0,Negative
+classy product,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+not specified,positive,2,1,Neutral
+waste of money!,negative,0,0,Negative
+nice product,positive,2,2,Positive
+good,positive,2,1,Neutral
+best in the market!,neutral,1,2,Positive
+good choice,positive,2,2,Positive
+does the job,positive,2,1,Neutral
+worth the money,neutral,1,1,Neutral
+great product,neutral,1,2,Positive
+not good,neutral,1,0,Negative
+fair,neutral,1,1,Neutral
+don't waste your money,negative,0,0,Negative
+not good,negative,0,0,Negative
+super!,neutral,1,2,Positive
+good,neutral,1,1,Neutral
+mind-blowing purchase,neutral,1,2,Positive
+excellent,positive,2,2,Positive
+brilliant,positive,2,2,Positive
+does the job,neutral,1,1,Neutral
+utterly disappointed,neutral,1,0,Negative
+fabulous!,positive,2,2,Positive
+not recommended at all,negative,0,0,Negative
+did not meet expectations,negative,0,0,Negative
+unsatisfactory,negative,0,0,Negative
+absolute rubbish!,neutral,1,0,Negative
+not specified,negative,0,1,Neutral
+worst experience ever!,negative,0,0,Negative
+just wow!,positive,2,2,Positive
+good choice,neutral,1,2,Positive
+nice,negative,0,1,Neutral
+worth every penny,positive,2,2,Positive
+unsatisfactory,neutral,1,0,Negative
+just okay,neutral,1,1,Neutral
+bad quality,neutral,1,1,Neutral
+just wow!,neutral,1,2,Positive
+just okay,negative,0,1,Neutral
+just wow!,positive,2,2,Positive
+classy product,positive,2,2,Positive
+awesome,positive,2,2,Positive
+terrific,positive,2,2,Positive
+awesome,positive,2,2,Positive
+super!,positive,2,2,Positive
+terrible product,negative,0,0,Negative
+nice,negative,0,1,Neutral
+must buy!,positive,2,2,Positive
+classy product,positive,2,2,Positive
+hated it!,neutral,1,0,Negative
+worth every penny,positive,2,2,Positive
+really nice,neutral,1,2,Positive
+nice product,neutral,1,2,Positive
+wonderful,positive,2,2,Positive
+does the job,neutral,1,1,Neutral
+good,neutral,1,1,Neutral
+unsatisfactory,negative,0,0,Negative
+not specified,neutral,1,1,Neutral
+worthless,negative,0,0,Negative
+excellent,positive,2,2,Positive
+very poor,negative,0,0,Negative
+must buy!,positive,2,2,Positive
+simply awesome,positive,2,2,Positive
+not specified,neutral,1,1,Neutral
+brilliant,positive,2,2,Positive
+brilliant,positive,2,2,Positive
+terrific purchase,positive,2,2,Positive
+terrific,positive,2,2,Positive
+worthless,negative,0,0,Negative
+fabulous!,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+really nice,positive,2,2,Positive
+worthless,neutral,1,0,Negative
+did not meet expectations,negative,0,0,Negative
+utterly disappointed,negative,0,0,Negative
+simply awesome,positive,2,2,Positive
+not specified,positive,2,1,Neutral
+good choice,negative,0,2,Positive
+absolute rubbish!,negative,0,0,Negative
+must buy!,positive,2,2,Positive
+utterly disappointed,negative,0,0,Negative
+must buy!,neutral,1,2,Positive
+does the job,neutral,1,1,Neutral
+decent product,negative,0,1,Neutral
+worth the money,positive,2,1,Neutral
+expected a better product,negative,0,0,Negative
+does the job,neutral,1,1,Neutral
+don't waste your money,negative,0,0,Negative
+worthless,negative,0,0,Negative
+awesome,positive,2,2,Positive
+not specified,negative,0,1,Neutral
+not recommended at all,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+terrific purchase,positive,2,2,Positive
+good,negative,0,1,Neutral
+hated it!,negative,0,0,Negative
+absolute rubbish!,negative,0,0,Negative
+mind-blowing purchase,positive,2,2,Positive
+absolute rubbish!,negative,0,0,Negative
+great product,positive,2,2,Positive
+excellent,positive,2,2,Positive
+pretty good,neutral,1,2,Positive
+wonderful,positive,2,2,Positive
+waste of money!,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+not recommended at all,neutral,1,0,Negative
+utterly disappointed,negative,0,0,Negative
+does the job,neutral,1,1,Neutral
+expected a better product,neutral,1,0,Negative
+value-for-money,positive,2,2,Positive
+bad quality,negative,0,1,Neutral
+useless product,negative,0,0,Negative
+awesome,positive,2,2,Positive
+awesome,positive,2,2,Positive
+fair,neutral,1,1,Neutral
+mind-blowing purchase,neutral,1,2,Positive
+not specified,neutral,1,1,Neutral
+not recommended at all,neutral,1,0,Negative
+worthless,positive,2,0,Negative
+best in the market!,positive,2,2,Positive
+delightful,positive,2,2,Positive
+mind-blowing purchase,positive,2,2,Positive
+utterly disappointed,positive,2,0,Negative
+awesome,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+good,neutral,1,1,Neutral
+classy product,positive,2,2,Positive
+don't waste your money,negative,0,0,Negative
+simply awesome,positive,2,2,Positive
+highly recommended,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+terrific purchase,positive,2,2,Positive
+good quality product,neutral,1,1,Neutral
+super!,neutral,1,2,Positive
+worth every penny,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+moderate,negative,0,1,Neutral
+good,negative,0,1,Neutral
+very poor,negative,0,0,Negative
+worthless,negative,0,0,Negative
+not good,negative,0,0,Negative
+really nice,positive,2,2,Positive
+delightful,neutral,1,2,Positive
+terrific,positive,2,2,Positive
+expected a better product,negative,0,0,Negative
+just wow!,neutral,1,2,Positive
+super!,positive,2,2,Positive
+horrible,negative,0,0,Negative
+waste of money!,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+does the job,neutral,1,1,Neutral
+super!,neutral,1,2,Positive
+worth every penny,positive,2,2,Positive
+useless product,neutral,1,0,Negative
+brilliant,positive,2,2,Positive
+fair,neutral,1,1,Neutral
+absolute rubbish!,negative,0,0,Negative
+super!,positive,2,2,Positive
+waste of money!,negative,0,0,Negative
+classy product,neutral,1,2,Positive
+value-for-money,neutral,1,2,Positive
+worthless,negative,0,0,Negative
+pretty good,neutral,1,2,Positive
+worst experience ever!,negative,0,0,Negative
+just wow!,neutral,1,2,Positive
+mind-blowing purchase,positive,2,2,Positive
+awesome,neutral,1,2,Positive
+excellent,positive,2,2,Positive
+horrible,negative,0,0,Negative
+simply awesome,positive,2,2,Positive
+excellent,neutral,1,2,Positive
+horrible,negative,0,0,Negative
+does the job,neutral,1,1,Neutral
+fabulous!,positive,2,2,Positive
+just okay,neutral,1,1,Neutral
+mind-blowing purchase,negative,0,2,Positive
+good choice,neutral,1,2,Positive
+very poor,negative,0,0,Negative
+horrible,neutral,1,0,Negative
+moderate,negative,0,1,Neutral
+fabulous!,positive,2,2,Positive
+waste of money!,negative,0,0,Negative
+classy product,positive,2,2,Positive
+terrific purchase,positive,2,2,Positive
+slightly disappointed,negative,0,1,Neutral
+not recommended at all,neutral,1,0,Negative
+very poor,negative,0,0,Negative
+simply awesome,positive,2,2,Positive
+horrible,negative,0,0,Negative
+simply awesome,neutral,1,2,Positive
+terrific purchase,positive,2,2,Positive
+classy product,neutral,1,2,Positive
+fair,neutral,1,1,Neutral
+great product,neutral,1,2,Positive
+awesome,positive,2,2,Positive
+great product,neutral,1,2,Positive
+horrible,negative,0,0,Negative
+fabulous!,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+terrific purchase,positive,2,2,Positive
+best in the market!,positive,2,2,Positive
+unsatisfactory,negative,0,0,Negative
+super!,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+absolute rubbish!,negative,0,0,Negative
+good choice,positive,2,2,Positive
+slightly disappointed,negative,0,1,Neutral
+absolute rubbish!,neutral,1,0,Negative
+terrible product,negative,0,0,Negative
+unsatisfactory,negative,0,0,Negative
+slightly disappointed,neutral,1,1,Neutral
+just wow!,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+just okay,neutral,1,1,Neutral
+delightful,positive,2,2,Positive
+nice product,positive,2,2,Positive
+not specified,positive,2,1,Neutral
+hated it!,negative,0,0,Negative
+good,negative,0,1,Neutral
+very poor,negative,0,0,Negative
+good,neutral,1,1,Neutral
+worthless,negative,0,0,Negative
+not specified,positive,2,1,Neutral
+fabulous!,neutral,1,2,Positive
+simply awesome,positive,2,2,Positive
+unsatisfactory,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+does the job,negative,0,1,Neutral
+simply awesome,positive,2,2,Positive
+simply awesome,neutral,1,2,Positive
+best in the market!,neutral,1,2,Positive
+unsatisfactory,positive,2,0,Negative
+excellent,positive,2,2,Positive
+waste of money!,negative,0,0,Negative
+pretty good,positive,2,2,Positive
+decent product,neutral,1,1,Neutral
+value-for-money,positive,2,2,Positive
+terrible product,negative,0,0,Negative
+worth every penny,positive,2,2,Positive
+fair,neutral,1,1,Neutral
+decent product,neutral,1,1,Neutral
+useless product,negative,0,0,Negative
+bad quality,neutral,1,1,Neutral
+good quality product,neutral,1,1,Neutral
+good quality product,negative,0,1,Neutral
+worth every penny,positive,2,2,Positive
+slightly disappointed,neutral,1,1,Neutral
+did not meet expectations,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+good quality product,positive,2,1,Neutral
+just okay,neutral,1,1,Neutral
+not specified,negative,0,1,Neutral
+decent product,positive,2,1,Neutral
+wonderful,positive,2,2,Positive
+awesome,positive,2,2,Positive
+highly recommended,neutral,1,2,Positive
+worthless,negative,0,0,Negative
+not specified,negative,0,1,Neutral
+not recommended at all,negative,0,0,Negative
+did not meet expectations,negative,0,0,Negative
+unsatisfactory,negative,0,0,Negative
+really nice,neutral,1,2,Positive
+terrible product,neutral,1,0,Negative
+not specified,neutral,1,1,Neutral
+utterly disappointed,negative,0,0,Negative
+simply awesome,neutral,1,2,Positive
+worth every penny,positive,2,2,Positive
+does the job,neutral,1,1,Neutral
+don't waste your money,negative,0,0,Negative
+did not meet expectations,negative,0,0,Negative
+not specified,neutral,1,1,Neutral
+must buy!,neutral,1,2,Positive
+worst experience ever!,negative,0,0,Negative
+does the job,neutral,1,1,Neutral
+fair,neutral,1,1,Neutral
+excellent,neutral,1,2,Positive
+mind-blowing purchase,neutral,1,2,Positive
+not specified,neutral,1,1,Neutral
+nice,neutral,1,1,Neutral
+decent product,positive,2,1,Neutral
+worth the money,neutral,1,1,Neutral
+good choice,neutral,1,2,Positive
+simply awesome,positive,2,2,Positive
+not specified,negative,0,1,Neutral
+nice,negative,0,1,Neutral
+don't waste your money,neutral,1,0,Negative
+hated it!,negative,0,0,Negative
+worth every penny,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+decent product,neutral,1,1,Neutral
+worth every penny,positive,2,2,Positive
+not good,negative,0,0,Negative
+highly recommended,positive,2,2,Positive
+fair,neutral,1,1,Neutral
+not specified,neutral,1,1,Neutral
+slightly disappointed,neutral,1,1,Neutral
+not good,neutral,1,0,Negative
+highly recommended,positive,2,2,Positive
+worst experience ever!,neutral,1,0,Negative
+fabulous!,positive,2,2,Positive
+worst experience ever!,neutral,1,0,Negative
+just okay,negative,0,1,Neutral
+not specified,negative,0,1,Neutral
+terrible product,neutral,1,0,Negative
+very poor,neutral,1,0,Negative
+could be way better,neutral,1,0,Negative
+brilliant,positive,2,2,Positive
+great product,positive,2,2,Positive
+worst experience ever!,neutral,1,0,Negative
+wonderful,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+mind-blowing purchase,neutral,1,2,Positive
+worth every penny,neutral,1,2,Positive
+terrible product,negative,0,0,Negative
+really nice,positive,2,2,Positive
+delightful,positive,2,2,Positive
+highly recommended,positive,2,2,Positive
+absolute rubbish!,negative,0,0,Negative
+worth every penny,neutral,1,2,Positive
+nice,neutral,1,1,Neutral
+just wow!,neutral,1,2,Positive
+not specified,positive,2,1,Neutral
+mind-blowing purchase,positive,2,2,Positive
+good,negative,0,1,Neutral
+great product,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+super!,negative,0,2,Positive
+very good,neutral,1,2,Positive
+good,neutral,1,1,Neutral
+highly recommended,positive,2,2,Positive
+classy product,positive,2,2,Positive
+good quality product,neutral,1,1,Neutral
+slightly disappointed,neutral,1,1,Neutral
+fabulous!,positive,2,2,Positive
+nice product,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+just wow!,positive,2,2,Positive
+worthless,negative,0,0,Negative
+slightly disappointed,neutral,1,1,Neutral
+highly recommended,positive,2,2,Positive
+nice,neutral,1,1,Neutral
+just wow!,positive,2,2,Positive
+does the job,positive,2,1,Neutral
+unsatisfactory,negative,0,0,Negative
+good,neutral,1,1,Neutral
+good,positive,2,1,Neutral
+wonderful,neutral,1,2,Positive
+bad quality,negative,0,1,Neutral
+absolute rubbish!,negative,0,0,Negative
+fair,neutral,1,1,Neutral
+must buy!,neutral,1,2,Positive
+best in the market!,neutral,1,2,Positive
+decent product,neutral,1,1,Neutral
+very good,positive,2,2,Positive
+very poor,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+does the job,neutral,1,1,Neutral
+utterly disappointed,negative,0,0,Negative
+terrific,neutral,1,2,Positive
+simply awesome,neutral,1,2,Positive
+bad quality,negative,0,1,Neutral
+worst experience ever!,negative,0,0,Negative
+hated it!,negative,0,0,Negative
+perfect product!,positive,2,2,Positive
+nice,positive,2,1,Neutral
+expected a better product,negative,0,0,Negative
+nice,neutral,1,1,Neutral
+not specified,positive,2,1,Neutral
+terrible product,neutral,1,0,Negative
+good choice,positive,2,2,Positive
+excellent,positive,2,2,Positive
+great product,negative,0,2,Positive
+simply awesome,positive,2,2,Positive
+expected a better product,negative,0,0,Negative
+just wow!,positive,2,2,Positive
+did not meet expectations,negative,0,0,Negative
+could be way better,neutral,1,0,Negative
+really nice,neutral,1,2,Positive
+really nice,positive,2,2,Positive
+not good,neutral,1,0,Negative
+terrific,positive,2,2,Positive
+mind-blowing purchase,neutral,1,2,Positive
+did not meet expectations,negative,0,0,Negative
+wonderful,positive,2,2,Positive
+waste of money!,negative,0,0,Negative
+delightful,neutral,1,2,Positive
+nice,neutral,1,1,Neutral
+mind-blowing purchase,negative,0,2,Positive
+classy product,positive,2,2,Positive
+good,positive,2,1,Neutral
+not specified,negative,0,1,Neutral
+worst experience ever!,negative,0,0,Negative
+good choice,positive,2,2,Positive
+very poor,negative,0,0,Negative
+mind-blowing purchase,positive,2,2,Positive
+absolute rubbish!,negative,0,0,Negative
+did not meet expectations,negative,0,0,Negative
+mind-blowing purchase,neutral,1,2,Positive
+classy product,positive,2,2,Positive
+worthless,negative,0,0,Negative
+utterly disappointed,neutral,1,0,Negative
+worthless,negative,0,0,Negative
+expected a better product,negative,0,0,Negative
+utterly disappointed,negative,0,0,Negative
+best in the market!,positive,2,2,Positive
+worth every penny,negative,0,2,Positive
+terrible product,negative,0,0,Negative
+terrific,positive,2,2,Positive
+three stars,negative,0,1,Neutral
+waste of money!,negative,0,0,Negative
+value-for-money,neutral,1,2,Positive
+unsatisfactory,negative,0,0,Negative
+good,neutral,1,1,Neutral
+excellent,positive,2,2,Positive
+does the job,neutral,1,1,Neutral
+decent product,neutral,1,1,Neutral
+waste of money!,negative,0,0,Negative
+just okay,neutral,1,1,Neutral
+pretty good,neutral,1,2,Positive
+fair,neutral,1,1,Neutral
+delightful,positive,2,2,Positive
+good,positive,2,1,Neutral
+wonderful,positive,2,2,Positive
+bad quality,negative,0,1,Neutral
+good,positive,2,1,Neutral
+mind-blowing purchase,positive,2,2,Positive
+delightful,positive,2,2,Positive
+expected a better product,negative,0,0,Negative
+don't waste your money,negative,0,0,Negative
+not specified,positive,2,1,Neutral
+excellent,positive,2,2,Positive
+nice,negative,0,1,Neutral
+best in the market!,positive,2,2,Positive
+wonderful,positive,2,2,Positive
+wonderful,neutral,1,2,Positive
+does the job,neutral,1,1,Neutral
+very poor,negative,0,0,Negative
+very poor,negative,0,0,Negative
+absolute rubbish!,negative,0,0,Negative
+did not meet expectations,negative,0,0,Negative
+slightly disappointed,negative,0,1,Neutral
+good,neutral,1,1,Neutral
+fair,negative,0,1,Neutral
+pretty good,neutral,1,2,Positive
+just okay,neutral,1,1,Neutral

@@ -1,0 +1,21 @@
+EVALUATION FINALE DU TRANSFORMER
+
+Nombre de tests : 1200
+Accuracy : 0.6717
+Macro F1 : 0.6660
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    Negative       0.81      0.69      0.75       400
+     Neutral       0.55      0.47      0.51       400
+    Positive       0.67      0.85      0.75       400
+
+    accuracy                           0.67      1200
+   macro avg       0.67      0.67      0.67      1200
+weighted avg       0.67      0.67      0.67      1200
+
+Matrice de confusion:
+[[278 100  22]
+ [ 63 188 149]
+ [  4  56 340]]
