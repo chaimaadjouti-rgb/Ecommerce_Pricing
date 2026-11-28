@@ -6,6 +6,7 @@ __pycache__/
 
 # Django
 backend/db.sqlite3
+db.sqlite3
 
 # Vue / Node
 frontend/node_modules/
@@ -17,10 +18,7 @@ frontend/dist/
 
 # Éditeurs
 .vscode/
-# Gros datasets Amazon
-datasets/processed/amazon_cleaned.csv
-datasets/processed/amazon_transformer_clean.csv
-datasets/reviews/amazon_reviews.tsv
+
 # Gros datasets Amazon
 datasets/processed/amazon_cleaned.csv
 datasets/processed/amazon_transformer_clean.csv
